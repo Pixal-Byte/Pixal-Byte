@@ -22,7 +22,7 @@ Though I think u either stumbled upon this profile idk how, or I already met u I
 
 *   💽  webpage: [pixal.ro](https://pixal.ro)
 *   🌍  Spawn point: Eastern Europe
-*   ✉️  Get in touch with my through config github repo's [issue tracker](https://github.com/Pixal-Byte/Pixal-Byte/issues).
+*   ✉️  Get in touch with me through config github repo's [issue tracker](https://github.com/Pixal-Byte/Pixal-Byte/issues).
 *   🧠  Learning Bash and Python
 *   💡  Working on [wiki-cli](https://github.com/Pixal-Byte/wiki-cli)
 *   💬  "Each skill takes growth, time and patience." -Me probably
