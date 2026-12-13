@@ -8,7 +8,7 @@ I like building terminal tools with ASCII interfaces and tinkering with old tech
 
 ## Stuff about me
 * I don't talk much, mostly if prompted $_{(Very\ NPC\ behavior\ if\ u\ ask\ me.)}$
-* Probably ambivert $_{(not\ confirmed).}$
+* Probably ambivert $_{(unconfirmed).}$
 * Aries 🔥
 * Part-time Photographer 📷
 * Dandere-coded 
