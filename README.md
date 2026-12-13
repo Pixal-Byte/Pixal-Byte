@@ -2,9 +2,9 @@
 ===================================
 ### Hi! 
 
-I'm Nova! I like to call myself a _chaos specialist_ cause it's sounds cooler than _curiosity-fueled_ nerd, and have been described by people through a multiverse of words. 
+I'm Nova! I like to call myself a _chaos specialist_ cause it's sounds cooler than _curiosity-fueled_ nerd. I like tinkering with tech, wether that's hardware or software.
 
-I like building terminal tools with ASCII interfaces. Aside from what I code, I do photography as a hobby, primarily wildlife and astrophotography. 
+I like building terminal tools with ASCII interfaces and tinkering with old tech. Aside from what I code $_{or\ break}$, I do photography as a hobby, primarily wildlife and astrophotography. 
 
 ## Stuff about me
 * I don't talk much, mostly if prompted $_{(Very\ NPC\ behavior\ if\ u\ ask\ me.)}$
